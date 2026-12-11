@@ -1,1 +1,172 @@
-
+{
+  "defaultReason": {
+    "en": "Blocked by DNS security, ad-blocking, or privacy filter lists.",
+    "ua": "Заблоковано фільтрами безпеки, блокування реклами або конфіденційності DNS."
+  },
+  "customReasons": {
+    "4chan.org": {
+      "en": "4chan is an unmoderated imageboard hosting extremist content, hate speech, and serious online safety risks.",
+      "ua": "4chan — це немодерований форум із високим рівнем екстремістського контенту, мови ворожнечі та ризиків для безпеки в мережі."
+    },
+    "4cdn.org": {
+      "en": "4chan is an unmoderated imageboard hosting extremist content, hate speech, and serious online safety risks.",
+      "ua": "4chan — це немодерований форум із високим рівнем екстремістського контенту, мови ворожнечі та ризиків для безпеки в мережі."
+    },
+    "bigo.tv": {
+      "en": "Bigo Live is a livestreaming platform associated with explicit content, online exploitation risks, and aggressive data collection.",
+      "ua": "Bigo Live — це стрімінгова платформа, пов'язана з відвертим контентом, ризиками експлуатації в мережі та агресивним збором даних."
+    },
+    "dola.com": {
+      "en": "Dola is a ByteDance-backed AI assistant that poses cross-border data transfer and user privacy concerns.",
+      "ua": "Dola — це ШІ-асистент від ByteDance, який несе ризики транскордонної передачі даних та порушення конфіденційності користувачів."
+    },
+    "ciciai.com": {
+      "en": "Dola is a ByteDance-backed AI assistant that poses cross-border data transfer and user privacy concerns.",
+      "ua": "Dola — це ШІ-асистент від ByteDance, який несе ризики транскордонної передачі даних та порушення конфіденційності користувачів."
+    },
+    "grindr.com": {
+      "en": "Grindr is a location-based dating platform restricted due to adult content exposure and historical location-privacy vulnerabilities.",
+      "ua": "Grindr — це платформа для знайомств за геолокацією, заблокована через контент для дорослих та вразливості конфіденційності даних."
+    },
+    "mail.ru": {
+      "en": "Mail.ru is a Russian state-aligned web portal carrying significant state surveillance, data harvesting, and phishing risks.",
+      "ua": "Mail.ru — це підконтрольний російській державі вебпортал зі значними ризиками стеження, збору даних та фішингу."
+    },
+    "max.ru": {
+      "en": "MAX is a Russian state-backed messenger with serious surveillance and privacy risks.",
+      "ua": "MAX — це російський державний месенджер із серйозними ризиками стеження та порушення конфіденційності."
+    },
+    "ok.ru": {
+      "en": "Odnoklassniki (OK.ru) is a Russian state-monitored social network linked to state surveillance, disinformation, and data collection.",
+      "ua": "Однокласники (OK.ru) — це підконтрольна російській державі соцмережа, пов'язана зі стеженням, дезінформацією та збором даних."
+    },
+    "odnoklassniki.ru": {
+      "en": "Odnoklassniki (OK.ru) is a Russian state-monitored social network linked to state surveillance, disinformation, and data collection.",
+      "ua": "Однокласники (OK.ru) — це підконтрольна російській державі соцмережа, пов'язана зі стеженням, дезінформацією та збором даних."
+    },
+    "tinder.com": {
+      "en": "Tinder is an online dating platform restricted on this network to prevent adult solicitation, scams, and excessive personal data tracking.",
+      "ua": "Tinder — це платформа для онлайн-знайомств, обмежена в цій мережі для захисту від шахрайства та надмірного збору особистих даних."
+    },
+    "vk.com": {
+      "en": "VKontakte (VK) is a Russian state-controlled social network posing critical surveillance, propaganda, and unmoderated media risks.",
+      "ua": "ВКонтакті (VK) — це підконтрольна російській державі соцмережа зі значними ризиками стеження, пропаганди та небезпечного контенту."
+    },
+    "vk.ru": {
+      "en": "VKontakte (VK) is a Russian state-controlled social network posing critical surveillance, propaganda, and unmoderated media risks.",
+      "ua": "ВКонтакті (VK) — це підконтрольна російській державі соцмережа зі значними ризиками стеження, пропаганди та небезпечного контенту."
+    },
+    "gov.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "kremlin.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "government.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "duma.gov.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "council.gov.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "ksrf.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "vsrf.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "mid.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "mil.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "mvd.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "fsb.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "svr.gov.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "fso.gov.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "rosgvard.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "mchs.gov.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "minjust.gov.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "minfin.gov.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "cbr.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "nalog.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "gosuslugi.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "rkn.gov.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "rospotrebnadzor.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "cikrf.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "pravo.gov.ru": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "xn--80aealotwbjpid2k.xn--p1ai": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "президент.рф": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "xn--b1aew.xn--p1ai": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    },
+    "мвд.рф": {
+      "en": "Access to this domain is restricted by VF Network policy due to cybersecurity advisories, data privacy risks, and information security threats.",
+      "ua": "Доступ до цього домену обмежено політикою мережі VF через рекомендації з кібербезпеки, ризики конфіденційності даних та загрози інформаційній безпеці."
+    }
+  }
+}
