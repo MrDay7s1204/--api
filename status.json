@@ -18,7 +18,7 @@
     },
     "android": {
       "name": "VF Studio Android",
-      "url": "https://songbook.vf-studio.pp.ua"
+      "url": "https://songbook.vf-studio.pp.ua",
       "status": "up",
       "group": "VF Studio",
       "note": "Client availability declared via status feed"
@@ -33,7 +33,7 @@
     "dashboard.sdabristolua.church": {
       "name": "SDA Bristol dashboard",
       "url": "https://dashboard.sdabristolua.church/",
-      "status": "up",
+      "status": "down",
       "group": "SDA Bristol",
       "note": "Administration portal"
     }
