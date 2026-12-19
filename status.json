@@ -1,5 +1,41 @@
 {
-  "Website": "ON",
-  "Backend": "ON",
-  "Android" : "ON",
+  "updatedAt": "2026-12-19T15:43:00Z",
+  "source": "Local status.json manifest",
+  "services": {
+    "vf-studio.pp.ua": {
+      "name": "VF Studio website",
+      "url": "https://vf-studio.pp.ua/",
+      "status": "up",
+      "group": "VF Studio",
+      "note": "Primary web frontend"
+    },
+    "api.vf-studio.pp.ua": {
+      "name": "VF Studio API",
+      "url": "https://api.vf-studio.pp.ua/",
+      "status": "up",
+      "group": "VF Studio",
+      "note": "Public backend and release endpoint"
+    },
+    "android": {
+      "name": "VF Studio Android",
+      "url": "https://songbook.vf-studio.pp.ua"
+      "status": "up",
+      "group": "VF Studio",
+      "note": "Client availability declared via status feed"
+    },
+    "sdabristolua.church": {
+      "name": "SDA Bristol website",
+      "url": "https://sdabristolua.church/",
+      "status": "up",
+      "group": "SDA Bristol",
+      "note": "Public church website"
+    },
+    "dashboard.sdabristolua.church": {
+      "name": "SDA Bristol dashboard",
+      "url": "https://dashboard.sdabristolua.church/",
+      "status": "up",
+      "group": "SDA Bristol",
+      "note": "Administration portal"
+    }
+  }
 }
