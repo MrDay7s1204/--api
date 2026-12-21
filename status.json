@@ -1,41 +1,46 @@
 {
-  "updatedAt": "2026-12-19T15:43:00Z",
+  "updatedAt": "2026-12-21T20:07:00Z",
   "source": "Local status.json manifest",
+  "cacheNotice": "Cached versions may still load in GB (UK) and UA (Ukraine).",
+  "cache": {
+    "mayServeStale": true,
+    "affectedRegions": ["GB", "UA"]
+  },
   "services": {
     "vf-studio.pp.ua": {
       "name": "VF Studio website",
       "url": "https://vf-studio.pp.ua/",
-      "status": "up",
+      "status": "down",
       "group": "VF Studio",
-      "note": "Primary web frontend"
+      "note": "Primary web frontend (cached version may still load in GB and UA)"
     },
     "api.vf-studio.pp.ua": {
       "name": "VF Studio API",
       "url": "https://api.vf-studio.pp.ua/",
-      "status": "up",
+      "status": "down",
       "group": "VF Studio",
-      "note": "Public backend and release endpoint"
+      "note": "Public backend and release endpoint (cached version may still load in GB and UA)"
     },
     "android": {
       "name": "VF Studio Android",
       "url": "https://songbook.vf-studio.pp.ua",
-      "status": "up",
+      "status": "down",
       "group": "VF Studio",
-      "note": "Client availability declared via status feed"
+      "note": "Client availability declared via status feed (cached version may still load in GB and UA)"
     },
     "sdabristolua.church": {
       "name": "SDA Bristol website",
       "url": "https://sdabristolua.church/",
-      "status": "up",
+      "status": "down",
       "group": "SDA Bristol",
-      "note": "Public church website"
+      "note": "Public church website (cached version may still load in GB and UA)"
     },
     "dashboard.sdabristolua.church": {
       "name": "SDA Bristol dashboard",
       "url": "https://dashboard.sdabristolua.church/",
       "status": "down",
       "group": "SDA Bristol",
-      "note": "Administration portal"
+      "note": "Administration portal (cached version may still load in GB and UA)"
     }
   }
 }
