@@ -45,8 +45,8 @@
   },
   {
     "name": "maintanence_mode",
-    "link": "yes",
-    "messege": "Host Error"
+    "link": "no",
+    "messege": "All up Working"
   },
   {
     "name": "error_mode",
